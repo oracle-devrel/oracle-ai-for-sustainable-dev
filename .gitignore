@@ -715,3 +715,14 @@ memory/video/*.mp4
 memory/video/presentation/*.mp4
 memory/video/presentation/*.gif
 oracle-ai-database-gcp-gemini/video/*.mp4
+
+# Local environment / credential files.
+# The scripts in this repository run `export `cat env.properties``, so the real
+# file has to live next to them - but it must never be committed. Use
+# env.properties.example as the starting point and keep your copy local.
+env.properties
+env.properties.*
+!env.properties.example
+*.properties.local
+.env.*
+!.env.example
